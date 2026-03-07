@@ -13,3 +13,7 @@ Here is some text that constitutes my first commit in my first repo.
 
 Here is more text that will be added in my second commit
 
+# My third commit
+
+Hi
+
