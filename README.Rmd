@@ -1,0 +1,9 @@
+---
+title: My first git repo
+author: Emalee Martin
+output: github_document
+---
+
+# My first commit
+
+Here is some text that constutues my first commit in my first repo.
