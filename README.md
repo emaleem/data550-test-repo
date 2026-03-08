@@ -7,6 +7,8 @@ Emalee Martin
 Here is some text that constitutes my first commit in my first repo. I
 am now adding a new line to this first commit ttext for another commit
 
+**Here is some text on the test branch. **
+
 # My second commit
 
 Here is more text that will be added in my second commit text for yet
