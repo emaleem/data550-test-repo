@@ -1,5 +1,5 @@
 ---
-title: My first git repo
+title: My first git repo (conflict test branch)
 author: Emalee Martin
 output: github_document
 ---
@@ -21,4 +21,9 @@ Hi
 #My test branch 
 
 here is some text i will commit to the test branch
+
+# my new test branch 
+
+more text
+
 
