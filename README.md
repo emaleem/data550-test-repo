@@ -5,11 +5,12 @@ Emalee Martin
 # My first commit
 
 Here is some text that constitutes my first commit in my first repo. I
-am now adding a new line to this first commit
+am now adding a new line to this first commit ttext for another commit
 
 # My second commit
 
-Here is more text that will be added in my second commit
+Here is more text that will be added in my second commit text for yet
+another commit
 
 # My third commit
 
